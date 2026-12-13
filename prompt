@@ -1,0 +1,32 @@
+1. Build an airline web page that can do the following:
+a. has two types of users, admin and user
+b. Admin can do:
+    - Add flights time
+    - Book flights
+    - cancel flights
+    - View flights
+    - view anyone booking
+c. user can do:
+    - Book flights
+    - cancel flights
+    - View flights
+    - view his own booking
+
+2. I don't want only one page, I want several pages, follow this
+a. First page is home page, which contains search box that will search for flights in certain time (day or month)
+b. second page is displayed after search button is clicked. This page contains all flights in that day/month.
+c. in this page, user can choose view detailes of flight and can book any fligh he chooses
+d. if he chooses to book the flight, he redirected to another page where he pays and confirm that he wants this flight
+
+3. I want to connect to sqlite DB to store flight data and passenger data
+
+4. make Administrator home page different from user home page.
+I want it to have a dashboard for all the flights and a button to add new flight which will be stored to the DB.
+when new flight pressed, i want to add the flight detailes added tot he db and displayed in the dashboard.
+
+5. Now build an AI chat agent that:
+a. can hold a conversation with the user
+b. can show the flights in specific date for a specific distination
+c. can book a ticket for the user based on user choice
+
+6. I want to connect to a free ai model, so make the ai agent uses google ai model instead of open ai model
